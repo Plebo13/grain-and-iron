@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://dxuhgxocv5a8h"]
 
+[ext_resource type="PackedScene" uid="uid://bpt7kcrl1l2wp" path="res://campaign/strategy_camera.tscn" id="1_csl2t"]
+
 [sub_resource type="PlaneMesh" id="PlaneMesh_svmvm"]
 size = Vector2(20, 20)
 
@@ -19,3 +21,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5, 0.5, 5)
 
 [node name="Ground" type="MeshInstance3D" parent="." unique_id=1268580716]
 mesh = SubResource("PlaneMesh_svmvm")
+
+[node name="StrategyCamera" parent="." unique_id=406888932 instance=ExtResource("1_csl2t")]
