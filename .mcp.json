@@ -1,0 +1,39 @@
+{
+  "mcpServers": {
+    "godot": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "godot-mcp-runtime@4.0.1"
+      ]
+    },
+    "vectorcraft": {
+      "command": "/Applications/VectorCraft.app/Contents/MacOS/vectorcraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--automation-read-root",
+        "${CLAUDE_PROJECT_DIR:-.}/art_source",
+        "--automation-read-root",
+        "${CLAUDE_PROJECT_DIR:-.}/assets",
+        "--automation-write-root",
+        "${CLAUDE_PROJECT_DIR:-.}/art_source",
+        "--automation-write-root",
+        "${CLAUDE_PROJECT_DIR:-.}/assets"
+      ]
+    },
+    "photocraft": {
+      "command": "/Applications/PhotoCraft.app/Contents/MacOS/photocraft-cli",
+      "args": [
+        "mcp",
+        "--headless",
+        "--automation-read-root",
+        "${CLAUDE_PROJECT_DIR:-.}/art_source",
+        "--automation-read-root",
+        "${CLAUDE_PROJECT_DIR:-.}/assets",
+        "--automation-write-root",
+        "${CLAUDE_PROJECT_DIR:-.}/art_source"
+      ]
+    }
+  }
+}

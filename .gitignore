@@ -1,0 +1,14 @@
+# Godot
+.godot/
+*.translation
+export_credentials.cfg
+/build/
+
+# Blender backup files
+*.blend1
+
+# Local agent settings
+.claude/settings.local.json
+
+# macOS
+.DS_Store
