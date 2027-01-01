@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://b7rws25knifdq"]
+
+[ext_resource type="Script" uid="uid://bqbr7mbccq6rr" path="res://campaign/terrain.gd" id="1_onwkp"]
+[ext_resource type="Texture2D" uid="uid://ckgdqfkcm88cp" path="res://assets/maps/height_map.png" id="2_5r58s"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_i4qik"]
+albedo_color = Color(0.27610916, 0.40026045, 0.1703532, 1)
+
+[node name="Terrain" type="MeshInstance3D" unique_id=431657758]
+material_override = SubResource("StandardMaterial3D_i4qik")
+script = ExtResource("1_onwkp")
+height_map = ExtResource("2_5r58s")
+point_count = 101

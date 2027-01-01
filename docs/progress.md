@@ -1,7 +1,7 @@
 # Progress
 
 **Current milestone:** M1, economy
-**Current lesson:** [1, strategy camera](lessons/01-camera.md)
+**Current lesson:** [2, 3D terrain](lessons/02-terrain.md)
 
 ## Milestones
 
@@ -20,8 +20,8 @@
 
 | Lesson | Task | New concepts | Status |
 |---|---|---|---|
-| 1 | Strategy camera | Nodes, scenes, input map, `_process`, `@export` | In progress |
-| 2 | 3D terrain from a height map | `Image`, `ArrayMesh`, normals | Open |
+| 1 | Strategy camera | Nodes, scenes, input map, `_process`, `@export` | Done |
+| 2 | 3D terrain from a height map | `Image`, `SurfaceTool`, normals | In progress |
 | 3 | Select a province with a click | Raycast, signals, color lookup | Open |
 | 4 | Goods and buildings as data | Custom `Resource` classes, `.tres` files | Open |
 | 5 | Game state and build command | `RefCounted`, command pattern, tests | Open |

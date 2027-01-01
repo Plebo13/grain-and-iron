@@ -1,11 +1,11 @@
 extends Node3D
 
 @export var camera_speed: float = 6.0
-@export var map_limit: float = 10.0
+@export var map_limit: float = 50.0
 @export var rotation_speed: float = 45.0
 @export var zoom_step: float = 1.0
 @export var zoom_min: float = 5.0
-@export var zoom_max: float = 30.0
+@export var zoom_max: float = 60.0
 
 @onready var camera: Camera3D = $Camera3D
 
